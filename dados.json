@@ -1,0 +1,30 @@
+[{
+    "nome": "Eduardo",
+    "idade": 21,
+    "profissao": "Engenheiro",
+    "endereco": "Santa Maria"
+},
+{
+    "nome": "Clara",
+    "idade": 20,
+    "profissao": "Médica",
+    "endereco": "Santa Lucia, Parque das fontes"
+},
+{
+    "nome": "João",
+    "idade": 27,
+    "profissao": "Programador",
+    "endereco": "Aeroporto"
+},
+{
+    "nome": "Paulo",
+    "idade": 45,
+    "profissao": "Empresário",
+    "endereco": "Loteamento Paraiso do Sul"
+},
+{
+    "nome": "Dani",
+    "idade": 41,
+    "profissao": "Enfermeira",
+    "endereco": "Orlando Dantas"
+}]
